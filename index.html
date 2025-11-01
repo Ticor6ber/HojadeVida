@@ -1,0 +1,150 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hoja de Vida</title>
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body class="bg-dark">
+  <header class="site-header bg-primary text-white">
+    <div class="container d-flex align-items-center justify-content-between py-3">
+      <div class="d-flex align-items-center gap-3">
+        <img src="./assets/img/profile.jpg" alt="foto perfil" class="profile-img" id="profileImg">
+        <div>
+          <h1 id="nameTitle">Ángel Pájaro</h1>
+          <p class="m-0 small text-white" id="sharedSubtitle">Estudiante de Desarrollo de Software</p>
+        </div>
+      </div>
+      <div>
+        <a id="linkedinLink" href="http://www.linkedin.com/in/ángel-pajaro-cordova-9ba895274" target="_blank" class="btn btn-light btn-sm">
+          <img src="./assets/img/linkedin.svg" alt="LinkedIn" class="icon"> LinkedIn
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <!-- Personal description / skills -->
+    <section class="card mb-4">
+      <div class="card-body">
+        <h2 class="card-title">Perfil y habilidades</h2>
+        <p id="personalDesc">Estudiante de desarrollo en software de tercer semestre, con experiencia en atención al cliente y soporte técnico. Soy una persona proactiva y autosuficiente, con experiencia en soporte técnico y atención al cliente. Actualmente estudio desarrollo de software y me enfoco en aprender Java. Destaco por mi capacidad para aprender rápidamente, adaptarme a nuevos desafíos y gestionar múltiples tareas, buscando siempre oportunidades para seguir creciendo en el campo tecnológico.</p>
+        <div class="skills-grid mt-3">
+          <div><strong>Lenguajes y tecnologías:</strong></div>
+          <ul id="skillsList">
+            <li>Java</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Bootstrap</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carousel of technologies -->
+    <section class="tech-carousel card mb-4">
+      <div class="card-body">
+        <h3 class="text-center">Tecnologías</h3>
+        <div class="carousel-wrapper position-relative mt-3">
+          <button class="carousel-control prev" id="prevBtn">&lsaquo;</button>
+          <div class="carousel-container d-flex gap-3" id="techContainer" role="list">
+            <!-- cards will be present in HTML for accessibility -->
+            <div class="card tech-card" role="listitem" data-tech="Java">
+              <img src="./assets/img/java.png" class="card-img-top tech-img" alt="Java">
+              <div class="card-body p-2"><h5 class="card-title text-center">Java</h5></div>
+            </div>
+            <div class="card tech-card" role="listitem" data-tech="JavaScript">
+              <img src="./assets/img/javascript.png" class="card-img-top tech-img" alt="JavaScript">
+              <div class="card-body p-2"><h5 class="card-title text-center">JavaScript</h5></div>
+            </div>
+            <div class="card tech-card" role="listitem" data-tech="HTML">
+              <img src="./assets/img/html.png" class="card-img-top tech-img" alt="HTML">
+              <div class="card-body p-2"><h5 class="card-title text-center">HTML</h5></div>
+            </div>
+            <div class="card tech-card" role="listitem" data-tech="CSS">
+              <img src="./assets/img/css.svg" class="card-img-top tech-img" alt="CSS">
+              <div class="card-body p-2"><h5 class="card-title text-center">CSS</h5></div>
+            </div>
+            <div class="card tech-card" role="listitem" data-tech="Bootstrap">
+              <img src="./assets/img/bootstrap.png" class="card-img-top tech-img" alt="Bootstrap">
+              <div class="card-body p-2"><h5 class="card-title text-center">Bootstrap</h5></div>
+            </div>
+            <div class="card tech-card" role="listitem" data-tech="MySQL">
+              <img src="./assets/img/mysql.png" class="card-img-top tech-img" alt="MySQL">
+              <div class="card-body p-2"><h5 class="card-title text-center">MySQL</h5></div>
+            </div>
+          </div>
+          <button class="carousel-control next" id="nextBtn">&rsaquo;</button>
+        </div>
+        <p class="mt-3 small text-center">Haz clic en una tecnología para marcarla (se guardará en el navegador).</p>
+      </div>
+    </section>
+
+    <!-- Experiences -->
+    <section class="experiences mb-4">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card h-100 d-flex flex-row align-items-center p-2 gap-3">
+            <img src="./assets/img/teleperformance.png" alt="Teleperformance" class="company-img">
+            <div>
+              <h5>Asesor Semibilingüe de Soporte Técnico - Teleperformance</h5>
+              <p class="small mb-1">Jun 2023 - Actualmente</p>
+              <p class="small text-muted">Proveo soporte técnico a usuarios en inglés y español, resolución de problemas y atención al cliente.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 d-flex flex-row align-items-center p-2 gap-3">
+            <img src="./assets/img/ibr.jpg" alt="IBR Latam" class="company-img">
+            <div>
+              <h5>Asesor de Retención - IBR Latam</h5>
+              <p class="small mb-1">Ene 2023 - Abr 2023</p>
+              <p class="small text-muted">Gestión de objeciones, negociación y retención de clientes con altos índices de satisfacción.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional contact form to demonstrate forms and localStorage -->
+    <section class="card mb-4">
+      <div class="card-body">
+        <h4>Contacto rápido</h4>
+        <form id="contactForm" class="row g-2">
+          <div class="col-12 col-md-6">
+            <label class="form-label">Tu nombre</label>
+            <input id="inputName" class="form-control" placeholder="Tu nombre">
+          </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label">Correo</label>
+            <input id="inputEmail" class="form-control" placeholder="ejemplo@mail.com" type="email">
+          </div>
+          <div class="col-12">
+            <label class="form-label">Mensaje</label>
+            <textarea id="inputMessage" class="form-control" rows="3"></textarea>
+          </div>
+          <div class="col-12 text-end">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer bg-primary py-3">
+    <div class="container d-flex justify-content-center gap-2 align-items-center">
+      <img src="./assets/img/LinkedIn_Logo.svg.png" alt="LinkedIn" class="icon">
+      <a class="text-white" id="footerLinkedin" href="http://www.linkedin.com/in/ángel-pajaro-cordova-9ba895274" target="_blank">Mi LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+
+/* styles.css - layout and responsive rules */
+:root{
+  --accent: #0d6efd;
+  --gutter: 1rem;
+}
+
+*{box-sizing:border-box}
+body{font-family: Inter, system-ui, Arial, sans-serif; background:#fff; color:#111;}
+
+/* Header */
+.site-header .profile-img{width:84px;height:84px;border-radius:50%;border:3px solid #ffffff;object-fit:cover}
+.site-header h1{font-size:1.6rem;margin:0}
+.site-header .icon{width:20px;height:20px;vertical-align:middle}
+
+/* Tech carousel */
+.carousel-wrapper{display:flex;align-items:center}
+.carousel-container{overflow-x:auto;padding:1rem 0;scroll-behavior:smooth}
+.tech-card{min-width:140px;max-width:140px;border:2px solid #111;cursor:pointer;flex:0 0 auto}
+.tech-card.selected{outline:4px solid rgba(13,110,253,0.25);transform:translateY(-6px)}
+.tech-img{height:90px;object-fit:contain;padding:0.6rem;background:#fff}
+
+/* Carousel controls */
+.carousel-control{position:relative;border:0;background:transparent;font-size:2rem;width:48px;height:48px}
+.prev{order:-1}
+.next{order:1}
+
+/* Company cards */
+.company-img{width:80px;height:60px;object-fit:contain}
+
+/* Footer */
+.site-footer .icon{width:15vh;height:20px}
+
+/* Skills list */
+.skills-grid ul{list-style:disc;margin:0;padding-left:1.25rem}
+
+/* Responsive layouts - desktop / tablet / mobile */
+
+/* Desktop (>=992px) */
+@media (min-width:992px){
+  .site-header h1{font-size:2rem}
+  .tech-card{min-width:160px;max-width:160px}
+}
+
+/* Tablet (>=768px and <992px) */
+@media (min-width:768px) and (max-width:991px){
+  .site-header{padding:0.5rem 0}
+  .profile-img{width:72px;height:72px}
+  .tech-card{min-width:140px}
+}
+
+/* Mobile (<768px) */
+@media (max-width:767px){
+  .container{padding-left:0.8rem;padding-right:0.8rem}
+  .site-header .container{flex-direction:column;align-items:flex-start;gap:0.75rem}
+  .carousel-container{padding-bottom:0.5rem}
+  .tech-card{min-width:120px;max-width:120px}
+}
+
+
+.carousel-container {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer y Edge antiguos */
+}
+
+.carousel-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari y Opera */
+}
